@@ -1,0 +1,100 @@
+{
+  "degradation": {
+    "states": []
+  },
+  "dependencies": [
+    {
+      "distribution": "external-only; no stock or Project Q bytes included",
+      "id": "nwn.stock.tdm01_hrdwd01",
+      "optional": false,
+      "version": "installed-user-owned-NWN-EE"
+    }
+  ],
+  "dimensionsM": {
+    "depth": 4.96,
+    "height": 3.74,
+    "width": 5.955696
+  },
+  "id": "finux.ranger-log-cabin",
+  "license": "CC-BY-4.0",
+  "materials": [
+    "stock NWN hardwood (user supplied)"
+  ],
+  "pivotM": [
+    0,
+    0,
+    0
+  ],
+  "provenance": {
+    "creator": "Finux",
+    "rightsBasis": "Original geometry and walkmesh; no copied external cabin art. Finux owner authorized public distribution of the exact prototype preview under CC BY 4.0. The user-owned NWN stock texture is external and not distributed or licensed.",
+    "sourceRevision": "native-qualified corrected prototype"
+  },
+  "releaseApproval": "Owner authorized public release as preview, 2026-12-24; final visual approval pending.",
+  "releaseStatus": "published-preview",
+  "resources": [
+    {
+      "license": "CC-BY-4.0",
+      "path": "README.md",
+      "role": "documentation",
+      "sha256": "9ff359e8c41cdf0ea39d312e32d76df596718dffec45992a63b405c1e84a8b4f",
+      "sizeBytes": 3090
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "appearance-row-template.txt",
+      "role": "appearance-template",
+      "sha256": "7df665affda88643ce9f4dcc738f0010e58f777fd8132baf70c03b0b46a82603",
+      "sizeBytes": 88
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/hv_rangercabin.mdl",
+      "resref": "hv_rangercabin",
+      "role": "runtime",
+      "sha256": "498b99b987113a9dc63e78531838329cde244c7b5a5454b4af556ee100185471",
+      "sizeBytes": 408089
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/hv_rangercabin.pwk",
+      "resref": "hv_rangercabin",
+      "role": "runtime",
+      "sha256": "72c5716cc2491eaf2b309c1d21db513e89d7be0b594382485c6a9a58c9624074",
+      "sizeBytes": 658
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "previews/neutral-model.png",
+      "role": "actual-model-render",
+      "sha256": "7dc6f65b5cc7a7554346e5c6f9d10807e2aea58845354ebd9b48a076b14c30c1",
+      "sizeBytes": 198077
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "verification.json",
+      "role": "validation-evidence",
+      "sha256": "95df70340b6cb3f5d179987c0bf0287e7bfee00ef186b5f12f208f2191aaf3e2",
+      "sizeBytes": 1095
+    }
+  ],
+  "schemaVersion": 1,
+  "tags": [
+    "building",
+    "cabin",
+    "rural",
+    "wood",
+    "log",
+    "walkmesh",
+    "prototype"
+  ],
+  "title": "Ranger log cabin (native-qualified prototype preview)",
+  "verification": {
+    "evidence": [
+      "verification.json"
+    ],
+    "native": "verified",
+    "visual": "pending"
+  },
+  "version": "prototype-1-preview"
+}

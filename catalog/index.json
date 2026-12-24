@@ -1,5 +1,154 @@
 {
   "schemaVersion": 1,
-  "status": "awaiting_first_validated_release",
-  "assets": []
+  "status": "preview",
+  "releaseTag": "preview-2026-12-24",
+  "manifestResourcePathBasis": "Paths in each manifest are relative to the archive root recorded with that asset.",
+  "assets": [
+    {
+      "id": "finux.cedar-rail-fence",
+      "version": "R03-preview",
+      "title": "Cedar rail fence (four-piece preview kit)",
+      "releaseStatus": "published-preview",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "building-kit",
+        "fence",
+        "wood",
+        "cedar",
+        "rural",
+        "post-and-rail",
+        "modular"
+      ],
+      "verification": {
+        "visual": "pending",
+        "native": "partial"
+      },
+      "manifest": "catalog/assets/finux.cedar-rail-fence/R03-preview/manifest.json",
+      "manifestSha256": "f924cabb07ef35ff0ae43102ca678ef169257a2fe67a338b986399b42eb53940",
+      "preview": "catalog/assets/finux.cedar-rail-fence/R03-preview/preview.png",
+      "previewSha256": "822a5bd025d87482507db68e71315fa56d585d83fce391f5eae414a2498b20f0",
+      "archive": {
+        "url": "https://github.com/ajh-finux/finux-model-library/releases/download/preview-2026-12-24/cedar-rail-fence-R03-preview.zip",
+        "sha256": "13bd1d518bb9c656c598eceeb51b68b50545d0e690e8e4bee84a20682673ff7a",
+        "sizeBytes": 6125770,
+        "root": "cedar-rail-fence-R03-preview/"
+      },
+      "dependencies": [],
+      "degradation": {
+        "states": []
+      },
+      "nativeHak": {
+        "url": "https://github.com/ajh-finux/finux-model-library/releases/download/preview-2026-12-24/fx_cedarr03.hak",
+        "sha256": "9ff8c47105a0158b765b160ad08c9e3111071bf0aec17f1a3e1e9c110f3e8af8",
+        "sizeBytes": 850866,
+        "members": [
+          {
+            "file": "fx_cdf_cedar.tga",
+            "sha256": "be9345d92b7eee9db8adb3526d29106ab17364972af44dfd82297d7bc5f4affc",
+            "sizeBytes": 786476
+          },
+          {
+            "file": "fx_cdf_post.mdl",
+            "sha256": "33defc4d96442deab1e88566c8c7793aee33743910c257c8d7923947624b3575",
+            "sizeBytes": 13948
+          },
+          {
+            "file": "fx_cdf_post.utp",
+            "sha256": "beecead0509c19950dad6bc20674a54b3f3ec008487b80f4365a44ac012445f9",
+            "sizeBytes": 2033
+          },
+          {
+            "file": "fx_cdf_rail_a.mdl",
+            "sha256": "433f92ce9f12b3cf05d9336b6b50555834fae2c731fb52baae53e75677481dc5",
+            "sizeBytes": 13948
+          },
+          {
+            "file": "fx_cdf_rail_a.utp",
+            "sha256": "7d10587d6095c01b6ae20f07ba7bcf48810af1e3f06450c65b9c87b030a12763",
+            "sizeBytes": 2039
+          },
+          {
+            "file": "fx_cdf_rail_b.mdl",
+            "sha256": "e0f8b4771f2ccedf2dfc285972aca9a5c3e77c9d5dbfa0748a9a5e7ad23e8d29",
+            "sizeBytes": 13948
+          },
+          {
+            "file": "fx_cdf_rail_b.utp",
+            "sha256": "ea6ea796678ae1c4b24de8fc0990cfe26c65c0de681df546976351116d19ee07",
+            "sizeBytes": 2039
+          },
+          {
+            "file": "fx_cdf_rail_c.mdl",
+            "sha256": "4d40c2abdf391668d996935f40c24236ccf5f53eb8b9c53cfb27269cec0797ed",
+            "sizeBytes": 13948
+          },
+          {
+            "file": "fx_cdf_rail_c.utp",
+            "sha256": "c472613c53bc6e21fd854d85d73d27b5bc2dfefb2b69cefd2627b69855e1801f",
+            "sizeBytes": 2039
+          }
+        ],
+        "scope": "Exact original native resources only; no full appearance table or game assets. Cedar fixture UTP appearance numbers must be mapped by recipient. Ranger uses user-supplied stock material. No additional native runtime test."
+      }
+    },
+    {
+      "id": "finux.ranger-log-cabin",
+      "version": "prototype-1-preview",
+      "title": "Ranger log cabin (native-qualified prototype preview)",
+      "releaseStatus": "published-preview",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "building",
+        "cabin",
+        "rural",
+        "wood",
+        "log",
+        "walkmesh",
+        "prototype"
+      ],
+      "verification": {
+        "visual": "pending",
+        "native": "verified"
+      },
+      "manifest": "catalog/assets/finux.ranger-log-cabin/prototype-1-preview/manifest.json",
+      "manifestSha256": "ca5d03418002caee7d75983d1193c02034da07abb19ca6268a15a957dd9ee7a6",
+      "preview": "catalog/assets/finux.ranger-log-cabin/prototype-1-preview/preview.png",
+      "previewSha256": "7dc6f65b5cc7a7554346e5c6f9d10807e2aea58845354ebd9b48a076b14c30c1",
+      "archive": {
+        "url": "https://github.com/ajh-finux/finux-model-library/releases/download/preview-2026-12-24/ranger-log-cabin-prototype-1-preview.zip",
+        "sha256": "84a3bde0c907a6d66923ac949f06d76b4d69cc3a3ffada4787674526eae32674",
+        "sizeBytes": 242735,
+        "root": "ranger-log-cabin-prototype-1-preview/"
+      },
+      "dependencies": [
+        {
+          "distribution": "external-only; no stock or Project Q bytes included",
+          "id": "nwn.stock.tdm01_hrdwd01",
+          "optional": false,
+          "version": "installed-user-owned-NWN-EE"
+        }
+      ],
+      "degradation": {
+        "states": []
+      },
+      "nativeHak": {
+        "url": "https://github.com/ajh-finux/finux-model-library/releases/download/preview-2026-12-24/fx_rangerp1.hak",
+        "sha256": "4892ead8772c007b22937f651f4820af52b85a3f4536c56b423137b0d3097326",
+        "sizeBytes": 408971,
+        "members": [
+          {
+            "file": "hv_rangercabin.mdl",
+            "sha256": "498b99b987113a9dc63e78531838329cde244c7b5a5454b4af556ee100185471",
+            "sizeBytes": 408089
+          },
+          {
+            "file": "hv_rangercabin.pwk",
+            "sha256": "72c5716cc2491eaf2b309c1d21db513e89d7be0b594382485c6a9a58c9624074",
+            "sizeBytes": 658
+          }
+        ],
+        "scope": "Exact original native resources only; no full appearance table or game assets. Cedar fixture UTP appearance numbers must be mapped by recipient. Ranger uses user-supplied stock material. No additional native runtime test."
+      }
+    }
+  ]
 }

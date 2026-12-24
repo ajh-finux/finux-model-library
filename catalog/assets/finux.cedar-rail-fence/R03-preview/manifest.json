@@ -1,0 +1,388 @@
+{
+  "components": [
+    {
+      "boundsM": [
+        [
+          -0.0762,
+          -0.0762,
+          -0.6096
+        ],
+        [
+          0.0762,
+          0.0762,
+          1.2192
+        ]
+      ],
+      "dimensionsM": [
+        0.1524,
+        0.1524,
+        1.8288
+      ],
+      "fixtureAppearance": 16971,
+      "pivotDescription": "post centre at grade",
+      "pivotM": [
+        0,
+        0,
+        0
+      ],
+      "resref": "fx_cdf_post",
+      "triangles": 176
+    },
+    {
+      "boundsM": [
+        [
+          0.0,
+          -0.01905,
+          -0.0381
+        ],
+        [
+          1.8288,
+          0.01905,
+          0.0381
+        ]
+      ],
+      "dimensionsM": [
+        1.8288,
+        0.0381,
+        0.0762
+      ],
+      "fixtureAppearance": 16972,
+      "pivotDescription": "rail starting end centre; +X toward next post",
+      "pivotM": [
+        0,
+        0,
+        0
+      ],
+      "resref": "fx_cdf_rail_a",
+      "triangles": 176
+    },
+    {
+      "boundsM": [
+        [
+          0.0,
+          -0.01905,
+          -0.0381
+        ],
+        [
+          1.8288,
+          0.01905,
+          0.0381
+        ]
+      ],
+      "dimensionsM": [
+        1.8288,
+        0.0381,
+        0.0762
+      ],
+      "fixtureAppearance": 16973,
+      "pivotDescription": "rail starting end centre; +X toward next post",
+      "pivotM": [
+        0,
+        0,
+        0
+      ],
+      "resref": "fx_cdf_rail_b",
+      "triangles": 176
+    },
+    {
+      "boundsM": [
+        [
+          0.0,
+          -0.01905,
+          -0.0381
+        ],
+        [
+          1.8288,
+          0.01905,
+          0.0381
+        ]
+      ],
+      "dimensionsM": [
+        1.8288,
+        0.0381,
+        0.0762
+      ],
+      "fixtureAppearance": 16974,
+      "pivotDescription": "rail starting end centre; +X toward next post",
+      "pivotM": [
+        0,
+        0,
+        0
+      ],
+      "resref": "fx_cdf_rail_c",
+      "triangles": 176
+    }
+  ],
+  "degradation": {
+    "states": []
+  },
+  "dependencies": [],
+  "dimensionsDescription": "Nominal single span, first post pivot at grade. Per-component verified bounds in appearance-template.json.",
+  "dimensionsM": {
+    "depth": 0.1524,
+    "height": 1.8288,
+    "width": 1.9812
+  },
+  "id": "finux.cedar-rail-fence",
+  "license": "CC-BY-4.0",
+  "materials": [
+    "original procedural cedar"
+  ],
+  "pivotM": [
+    0,
+    0,
+    0
+  ],
+  "provenance": {
+    "creator": "Finux",
+    "rightsBasis": "Original procedural geometry and texture; no imported third-party textures. Finux owner authorized public distribution of the exact R03 preview under CC BY 4.0.",
+    "sourceArchiveSha256": "cb5ef0aed861f034109ffd1b0d9e387466b907d9179e8c2863ec9fbf7963773c",
+    "sourceRevision": "R03"
+  },
+  "releaseApproval": "Owner authorized public release as preview, 2026-12-24; final visual approval pending.",
+  "releaseStatus": "published-preview",
+  "resources": [
+    {
+      "license": "CC-BY-4.0",
+      "path": "README.md",
+      "role": "documentation",
+      "sha256": "be59d0d8506316b0b4731b5396476117e5e1b09c73a1c11ae7f9aa82aa6b5589",
+      "sizeBytes": 2970
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "appearance-template.json",
+      "role": "appearance-template",
+      "sha256": "c48fd0e9f08498ed958a1f9502414aa7820b88018d0b7418741ed1d49000e317",
+      "sizeBytes": 2183
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_cedar.tga",
+      "resref": "fx_cdf_cedar",
+      "role": "runtime",
+      "sha256": "be9345d92b7eee9db8adb3526d29106ab17364972af44dfd82297d7bc5f4affc",
+      "sizeBytes": 786476
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_post.mdl",
+      "resref": "fx_cdf_post",
+      "role": "runtime",
+      "sha256": "33defc4d96442deab1e88566c8c7793aee33743910c257c8d7923947624b3575",
+      "sizeBytes": 13948
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_post.utp",
+      "resref": "fx_cdf_post",
+      "role": "runtime",
+      "sha256": "beecead0509c19950dad6bc20674a54b3f3ec008487b80f4365a44ac012445f9",
+      "sizeBytes": 2033
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_rail_a.mdl",
+      "resref": "fx_cdf_rail_a",
+      "role": "runtime",
+      "sha256": "433f92ce9f12b3cf05d9336b6b50555834fae2c731fb52baae53e75677481dc5",
+      "sizeBytes": 13948
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_rail_a.utp",
+      "resref": "fx_cdf_rail_a",
+      "role": "runtime",
+      "sha256": "7d10587d6095c01b6ae20f07ba7bcf48810af1e3f06450c65b9c87b030a12763",
+      "sizeBytes": 2039
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_rail_b.mdl",
+      "resref": "fx_cdf_rail_b",
+      "role": "runtime",
+      "sha256": "e0f8b4771f2ccedf2dfc285972aca9a5c3e77c9d5dbfa0748a9a5e7ad23e8d29",
+      "sizeBytes": 13948
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_rail_b.utp",
+      "resref": "fx_cdf_rail_b",
+      "role": "runtime",
+      "sha256": "ea6ea796678ae1c4b24de8fc0990cfe26c65c0de681df546976351116d19ee07",
+      "sizeBytes": 2039
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_rail_c.mdl",
+      "resref": "fx_cdf_rail_c",
+      "role": "runtime",
+      "sha256": "4d40c2abdf391668d996935f40c24236ccf5f53eb8b9c53cfb27269cec0797ed",
+      "sizeBytes": 13948
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "native/fx_cdf_rail_c.utp",
+      "resref": "fx_cdf_rail_c",
+      "role": "runtime",
+      "sha256": "c472613c53bc6e21fd854d85d73d27b5bc2dfefb2b69cefd2627b69855e1801f",
+      "sizeBytes": 2039
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "previews/R03_components.png",
+      "role": "actual-model-render",
+      "sha256": "fc231c7decffa9441de0b6353c0777c198a0c0ef297f44bc6373811bdbeca79f",
+      "sizeBytes": 1444030
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "previews/R03_detail.png",
+      "role": "actual-model-render",
+      "sha256": "fbcd0f0e16e60099f7810a3285c387de2ca985da9cca768f5f2cd6b386e9a1b8",
+      "sizeBytes": 1193789
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "previews/R03_front.png",
+      "role": "actual-model-render",
+      "sha256": "822a5bd025d87482507db68e71315fa56d585d83fce391f5eae414a2498b20f0",
+      "sizeBytes": 1464568
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "previews/R03_slope.png",
+      "role": "actual-model-render",
+      "sha256": "8464642ac52e86e070f76603abb887e06e92ef58e7a0c57458e7ea810a754d99",
+      "sizeBytes": 301675
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_cedar.mtl",
+      "role": "editable",
+      "sha256": "e8dfd4a43f8610f38cbee7f30eace5845f0e106cd212bd8cea5b5df3a54aacc4",
+      "sizeBytes": 116
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_cedar.png",
+      "role": "editable",
+      "sha256": "eae14b0624d3d126bf060b51cbb7ba7179e04730f83d0e6fafeaf20fbbdae633",
+      "sizeBytes": 265725
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_post.glb",
+      "role": "editable",
+      "sha256": "d684e8a5576343759438294f706012977fd9480ffff188c860c7af7a84c53b70",
+      "sizeBytes": 273080
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_post.mdl",
+      "resref": "fx_cdf_post",
+      "role": "editable",
+      "sha256": "6e453ba39efc47de673a46dd249732907c10fb6bf46a2e01d27fbc56ef7151a4",
+      "sizeBytes": 17037
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_post.obj",
+      "role": "editable",
+      "sha256": "950b358a0de050244575f48e00586dcd330009670180af367ab8d4819106f122",
+      "sizeBytes": 25678
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_a.glb",
+      "role": "editable",
+      "sha256": "bb8053a63fe71a04f18614407d5a09e9e590ab5ed0ae1438803fc91a80618486",
+      "sizeBytes": 273072
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_a.mdl",
+      "resref": "fx_cdf_rail_a",
+      "role": "editable",
+      "sha256": "9439672a19553bc3a3ccb33c2be83d1d22d491e24d3d86c1c8094e6da76def60",
+      "sizeBytes": 16798
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_a.obj",
+      "role": "editable",
+      "sha256": "e489cd59234798748b1a56e5f9ab74106184c0aa5f5a764fbbd0fd84967e7528",
+      "sizeBytes": 25613
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_b.glb",
+      "role": "editable",
+      "sha256": "68fee472be9575197536c211f343d2dd0d10b7ce2decc98cfc0495851f421bec",
+      "sizeBytes": 273072
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_b.mdl",
+      "resref": "fx_cdf_rail_b",
+      "role": "editable",
+      "sha256": "1738210d8945f316c647b49266465789d9c4be31cf76faab0da2c313be7bcf54",
+      "sizeBytes": 16842
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_b.obj",
+      "role": "editable",
+      "sha256": "870c9dc913c07318f2b0141b853bd1606f2b7a7f5e0b63f3562290572ebe0aee",
+      "sizeBytes": 25610
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_c.glb",
+      "role": "editable",
+      "sha256": "536bf90b9dd5970e48b6eb797c8874b2a97c4d30b674db061d3ad2af06773ed7",
+      "sizeBytes": 273072
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_c.mdl",
+      "resref": "fx_cdf_rail_c",
+      "role": "editable",
+      "sha256": "f8e14371c73d14e4f00fcce3185bb8a33aa3aae22e92d8068005ca2041a7ea4e",
+      "sizeBytes": 16790
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "source/fx_cdf_rail_c.obj",
+      "role": "editable",
+      "sha256": "a260232ff36a25933fa1fb6deb2f6f2949e90e59985dad225eec35ba72c2a4d9",
+      "sizeBytes": 25610
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "verification.json",
+      "role": "validation-evidence",
+      "sha256": "d548c09a91f20b984d084e21067d0609e1b4bda697395e8bf48f79fa5e55611d",
+      "sizeBytes": 1229
+    }
+  ],
+  "schemaVersion": 1,
+  "tags": [
+    "building-kit",
+    "fence",
+    "wood",
+    "cedar",
+    "rural",
+    "post-and-rail",
+    "modular"
+  ],
+  "title": "Cedar rail fence (four-piece preview kit)",
+  "verification": {
+    "evidence": [
+      "verification.json"
+    ],
+    "native": "partial",
+    "visual": "pending"
+  },
+  "version": "R03-preview"
+}
