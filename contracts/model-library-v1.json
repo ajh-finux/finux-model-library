@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "status": "draft_for_negotiation",
+  "rfc": "RFC-0005",
+  "authority": "Git canonical; accepted RFCs highest within scope; draft not an override.",
+  "shared": [
+    {
+      "id": "research-first",
+      "when": "New or materially changed physical object, material, landscape, process or cultural practice, including generators, texture-only features and prototypes.",
+      "must": "Research real-world analogues before choosing physical defaults. Record sources, units, dimensions, materials, construction, weathering, variation, fantasy departures and uncertainty. Reuse accepted research. Pure UI/infrastructure fixes do not require unrelated physical research."
+    },
+    {
+      "id": "authority",
+      "when": "Reading, editing, importing or exporting suite state.",
+      "must": "Respect accepted RFCs, Git identity, revisioned assets, original provenance, explicit scope and reversible edits. Do not silently replace private sources, authored work or checkpoints."
+    },
+    {
+      "id": "verify",
+      "when": "Claiming implementation or readiness.",
+      "must": "Pin matching web/engine/assets, verify ordinary interaction on representative disposable data, and distinguish prototype, visual acceptance, native/runtime readback and release. No incomplete or known-blocked PR or rollout."
+    },
+    {
+      "id": "ui",
+      "when": "Adding or modifying controls.",
+      "must": "Use the suite UI standard, shared zoom, dockable windowshade panes, edge collapse, clear pending Apply/Undo, appropriate input dimensions and compact numeric controls. Keep progress and errors visible."
+    }
+  ],
+  "tools": {
+    "architect": {
+      "title": "NWN Architect",
+      "role": "Building editor",
+      "rules": [
+        {
+          "id": "architect-domain",
+          "when": "Developing or authoring in this tool.",
+          "must": "Research physical construction, player dimensions, support, access, materials, joints, weathering, roofs and grades before choosing defaults. Verify actual model, openings, placement and round-trip."
+        }
+      ]
+    },
+    "texture-foundry": {
+      "title": "NWN Texture Foundry",
+      "role": "Material and texture editor/catalog",
+      "rules": [
+        {
+          "id": "texture-foundry-domain",
+          "when": "Developing or authoring in this tool.",
+          "must": "Research size, density, physical materials/palettes, construction, grout, edge, weathering and environment before choosing recipes. Keep individual tessera material colour uniform; use stage review from source, scale and palette to pieces, finish/wear and export. Preserve immutable masters, recipes and versioned assets. Default runtime long edge 512px; justify departures, show actual output at physical scale."
+        }
+      ]
+    },
+    "placeables": {
+      "title": "NWN Placeables Browser",
+      "role": "Asset catalog and management",
+      "rules": [
+        {
+          "id": "placeables-domain",
+          "when": "Developing or authoring in this tool.",
+          "must": "Reuse before creating. Require tags and provenance for automatic finished import; route incomplete entries to manual correction. Preserve version and usage dependencies. Culling and export must not silently remove referenced assets. New physical designs inherit research and actual model verification."
+        }
+      ]
+    }
+  },
+  "assetPublication": {
+    "stableIdentity": "Asset ID and immutable version; per-file SHA-256; native resrefs are case-insensitive and collision-audited.",
+    "approval": "Only explicit release-authorized redistributable assets. No private references, source history, secrets, stock dependencies or live maps.",
+    "degradation": "Declare only verified states with separate resources, footprint, anchor, supported collision, and transitions where validated. A viewer may ignore unknown optional extensions.",
+    "metadata": "Tags and provenance required for automatic finished import. Incomplete imports require manual correction; missing rights prevents public distribution.",
+    "native": "Provide standalone NWN packages plus per-model dependency metadata and 2DA merge rows; no Landscaper runtime dependency.",
+    "source": "Editable source/master archive when redistributable; runtime artifacts pinned and checksummed, separately versioned."
+  }
+}
